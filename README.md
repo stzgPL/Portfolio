@@ -1,96 +1,78 @@
-# 👋 Cześć! Jestem Maciek
+# 👋 Cześć, jestem Maciek!
 
-### 💻 Frontend Developer in Progress
+### 💻 Frontend Developer | Learning & Building
 
-Rozwijam się w kierunku Frontendu, tworzę własne projekty i stale poszerzam swoją wiedzę z zakresu programowania.
-
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Frontend+Developer+in+Progress;Learning+HTML%2C+CSS+%26+JavaScript;Building+and+Improving+Projects](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&duration=3000\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=500\&lines=Frontend+Developer+in+Progress;Learning+HTML%2C+CSS+%26+JavaScript;Building+and+Improving+Projects)" alt="Typing SVG" /> \</p>
+Tworzę własne projekty, rozwijam umiejętności programistyczne i poznaję nowe technologie. Stawiam przede wszystkim na praktykę i ciągły rozwój.
 
 ---
 
 ## 🧑‍💻 O mnie
 
-Mam na imię Maciek i jestem początkującym programistą Frontend. Interesuję się tworzeniem stron internetowych, projektowaniem interfejsów oraz rozwijaniem własnych projektów.
-
-Nie ograniczam się tylko do teorii – staram się zdobywać doświadczenie poprzez praktykę, eksperymentowanie i rozwiązywanie problemów.
-
-- 🌍 Lokalizacja: Polska
-- 💻 Główny kierunek: Frontend Development
-- 📚 Nieustannie rozwijam swoje umiejętności
-- 🚀 Stawiam na praktykę i własne projekty
+- 🇵🇱 Lokalizacja: Polska
+- 💻 Kierunek: Frontend Development
+- 🚀 Lubię tworzyć własne projekty i eksperymentować z kodem.
+- 📚 Nieustannie uczę się nowych technologii.
+- 🎯 Moim celem jest rozwój jako Frontend Developer.
 
 ---
 
-## 🛠️ Technologie i narzędzia
+## 🛠️ Technologie
 
-**Języki i technologie, z którymi pracuję:**
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,js,java,git,github,vscode](https://skillicons.dev/icons?i=html,css,js,java,git,github,vscode)" /> \</p>
-
-| Technologia       | Poziom     |
-| ----------------- | ---------- |
-| HTML5             | Podstawowy |
-| CSS3              | Podstawowy |
-| JavaScript (ES6+) | Podstawowy |
-| Java              | Podstawy   |
-| PHP               | Podstawy   |
-| Git & GitHub      | Podstawy   |
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,java,git,github,vscode" alt="Technologie">
+</p>
 
 ---
 
-### 🧪 Projekty eksperymentalne
+## 🚀 Projekty
 
-Poza większymi projektami tworzę również mniejsze aplikacje i strony służące do nauki oraz testowania nowych rozwiązań.
+Tworzę własne projekty oraz eksperymentalne aplikacje, które pozwalają mi rozwijać umiejętności programistyczne.
 
-Najczęściej eksperymentuję z:
-
-- Strukturą dokumentów HTML.
-- Stylowaniem i layoutami CSS.
-- Interakcjami w JavaScript.
-- Formularzami i elementami stron internetowych.
+- 🌐 Strony internetowe.
+- 🎨 Projekty frontendowe.
+- ⚡ Interakcje w JavaScript.
+- 📝 Formularze i dynamiczne elementy stron.
+- 🔧 Eksperymenty z PHP.
 
 ---
 
-## 📚 Aktualnie rozwijam się w kierunku
+## 📚 Aktualnie się uczę
 
-- 📄 HTML5 – semantyka i dostępność.
-- 🎨 CSS – nowoczesne techniki stylowania.
-- ⚡ JavaScript – lepsze zrozumienie języka.
-- 🔷 TypeScript – poznawanie typowania.
-- 🧪 Testy jednostkowe – podstawy testowania kodu.
+- HTML5 – semantyka i dostępność.
+- CSS3 – nowoczesne techniki stylowania.
+- JavaScript – rozwijanie praktycznych umiejętności.
+- PHP – podstawy programowania backendowego.
+- TypeScript – podstawy typowania.
+- Testy jednostkowe – podstawy testowania kodu.
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=TWOJ_LOGIN&show_icons=true&theme=tokyonight&hide_border=true&locale=pl](https://github-readme-stats.vercel.app/api?username=stzgPL\&show_icons=true\&theme=tokyonight\&hide_border=true\&locale=pl)" />
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=TWOJ_LOGIN&layout=compact&theme=tokyonight&hide_border=true&locale=pl](https://github-readme-stats.vercel.app/api/top-langs/?username=stzgPL\&layout=compact\&theme=tokyonight\&hide_border=true\&locale=pl)" />
-\</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=stzgPL&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=stzgPL&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages">
+</p>
 
 ---
 
 ## 📫 Kontakt
 
-Jeśli chcesz się ze mną skontaktować lub porozmawiać o projektach:
-
-\<p>
-&#x20; \<a href="mailto\:mdoctor131\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact%20me-red?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20me-red?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://discord.com/](https://discord.com/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Discord-strefazagrozenia-5865F2?style=for-the-badge&logo=discord&logoColor=white](https://img.shields.io/badge/Discord-strefazagrozenia-5865F2?style=for-the-badge\&logo=discord\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+<p align="left">
+  <a href="mailto:mdoctor131@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  </a>
+  <a href="https://discord.com/">
+    <img src="https://img.shields.io/badge/Discord-strefazagrozenia-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord">
+  </a>
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<i>"Great things are built one line of code at a time."\</i>
-&#x20; \<br>\<br>
-&#x20; ⭐ Dzięki za odwiedzenie mojego profilu!
-\</p>
-
-\<p align="center">
-&#x20; \<sub>Ostatnia aktualizacja: 08.12.2026\</sub>
-\</p>
+<p align="center">
+  <i>"Great things are built one line of code at a time."</i>
+  <br><br>
+  ⭐ Dzięki za odwiedzenie mojego profilu!
+  <br><br>
+  <sub>Ostatnia aktualizacja: 08.12.2026</sub>
+</p>
